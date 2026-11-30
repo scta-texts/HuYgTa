@@ -1,10 +1,12 @@
 {
   "_metadata": {
-    "schema_version": "1.0",
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
     "generated_at": "2026-10-11T13:49:15Z",
     "model": "claude-opus-5-5",
     "prompt_version": "interpretation-v1",
-    "source_commit": "ee451f4"
+    "source_commit": "ee451f4617f21f0272900786da6a53fda4f5bc21",
+    "generation_method": "hierarchical"
   },
   "HuYgTa-188394-d1e111": {
     "summary": "Rubric (with a garbled numeral for Distinctio XXIII) announcing both a general division of the treatise on the perfections belonging to Christ the head and to his members, and a particular subdivision of the present distinction, in which the discussion of the habit of faith begins.",
@@ -60,7 +62,7 @@
       "object of faith"
     ],
     "_metadata": {
-      "level": "div",
+      "level": "unlabeled",
       "generation_method": "descendant_summaries",
       "input_ids": [
         "HuYgTa-188394-d1e111",

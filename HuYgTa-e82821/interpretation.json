@@ -1,10 +1,12 @@
 {
   "_metadata": {
-    "schema_version": "1.0",
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
     "generated_at": "2026-09-25T12:41:07Z",
     "model": "claude-sonnet-5",
     "prompt_version": "interpretation-v1",
-    "source_commit": "c560df2"
+    "source_commit": "c560df2821911fed8f655638596a1575465d127f",
+    "generation_method": "hierarchical"
   },
   "HuYgTa-e82821-d1e111": {
     "summary": "Rubric announcing Distinctio XXVII and stating its topic in advance: a clear and lucid division of the distinction, in which it is investigated in what ways God is said to exist in things.",
@@ -52,7 +54,7 @@
       "divine presence"
     ],
     "_metadata": {
-      "level": "div",
+      "level": "unlabeled",
       "generation_method": "descendant_summaries",
       "input_ids": [
         "HuYgTa-e82821-d1e111",

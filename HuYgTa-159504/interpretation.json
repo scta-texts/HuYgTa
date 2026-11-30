@@ -1,10 +1,12 @@
 {
   "_metadata": {
-    "schema_version": "1.0",
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
     "generated_at": "2026-09-25T12:41:07Z",
     "model": "claude-sonnet-5",
     "prompt_version": "interpretation-v1",
-    "source_commit": "c560df2"
+    "source_commit": "c560df2821911fed8f655638596a1575465d127f",
+    "generation_method": "hierarchical"
   },
   "HuYgTa-159504-d1e111": {
     "summary": "Rubric announcing Distinctions XLIII and XLIV together and stating their topic in advance: a complete division of these distinctions, which treat both sin against the Holy Spirit and the origin of the power to sin.",
@@ -55,7 +57,7 @@
       "potentia dominandi"
     ],
     "_metadata": {
-      "level": "div",
+      "level": "unlabeled",
       "generation_method": "descendant_summaries",
       "input_ids": [
         "HuYgTa-159504-d1e111",

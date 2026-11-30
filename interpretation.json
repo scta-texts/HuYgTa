@@ -1,12 +1,15 @@
 {
   "_metadata": {
-    "schema_version": "1.0",
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation-ancestors.schema.json",
     "generated_at": "2026-10-11T13:49:15Z",
     "model": "claude-opus-5-5",
     "prompt_version": "interpretation-ancestors-v1",
-    "source_commit": "ee451f4",
+    "source_commit": "ee451f4617f21f0272900786da6a53fda4f5bc21",
     "generation_method": "hierarchical",
-    "scope": "Ancestor-level (non-item) interpretations derived from item interpretation.json files via the EDF"
+    "scope": "Ancestor-level (non-item) interpretations derived from item interpretation.json files via the EDF",
+    "source_structure": "/scta-projectfiles/HuYgTa.xml",
+    "structure_commit": "3d81fb25a3b4ec3e0945a3d83129ba698f0d4dde"
   },
   "HuYgTa-d1e91": {
     "summary": "Prologue to Book 1 of Thomas of Strasbourg's commentary on the Sentences. It opens with an inaugural sermon on 'Dedit abyssus vocem suam' (Hab 3:10), which commends Scripture as God's voice, the graced medium of beatitude in this life, by its four causes, and commends the four books of the Sentences. Three further 'circa textum' sections divide the Lombard's prologue according to its rhetorical aim of making readers benevolent, attentive and docile. Each introduces one of four questions that together form Thomas's account of theology. Q.1 holds that God is the subject of the wayfarer's theology not under the infinite, absolute ratio of deity but under a special ratio: supremely lovable truth proportioned to a soul not yet in glory, in agreement with Giles of Rome's 'Deus ut glorificator'. Q.2 holds that this theology is truly a science according to the knower's capacity, with the articles of faith as its principles. It is subalternate only broadly to the science of God and the blessed, it is properly wisdom, and it is one science because its object is one. Q.3 argues that by absolute power God could give a wayfarer intuitive vision without ending his state as wayfarer, since beatitude consists in fruition. It denies, against Scotus, that perfect abstractive knowledge of the divine essence is possible, and it holds that faith can coexist with vision, science and opinion. Q.4 concludes that since a science is named from its end, and theology's end is the love of God, theology is properly 'affective', a third genus beyond the speculative and the practical. A single thesis unifies the prologue: theology is defined by its end, the love of God, and both its subject (Q.1) and its genus (Q.4) are specified by that end.",
@@ -45,7 +48,7 @@
       "Henry of Ghent"
     ],
     "_metadata": {
-      "level": "liber1-prologus",
+      "level": "prologue",
       "generation_method": "descendant_summaries",
       "input_ids": [
         "HuYgTa-d1e3XX",
@@ -61,7 +64,7 @@
       "model": "claude-opus-5-5",
       "prompt_version": "interpretation-ancestors-v1",
       "generated_at": "2026-10-03T13:56:48Z",
-      "source_commit": "a56b5be",
+      "source_commit": "a56b5bebe96947c46c3fbba8bc3c260a948f489a",
       "source_structure": "scta-projectfiles/HuYgTa.xml"
     }
   },
@@ -87,7 +90,7 @@
       "divisio textus"
     ],
     "_metadata": {
-      "level": "liber1-distinctio37",
+      "level": "distinction",
       "generation_method": "descendant_summaries",
       "input_ids": [
         "HuYgTa-e82821",
@@ -97,7 +100,7 @@
       "model": "claude-opus-5-5",
       "prompt_version": "interpretation-ancestors-v1",
       "generated_at": "2026-10-03T13:56:48Z",
-      "source_commit": "a56b5be",
+      "source_commit": "a56b5bebe96947c46c3fbba8bc3c260a948f489a",
       "source_structure": "scta-projectfiles/HuYgTa.xml"
     }
   },
@@ -122,7 +125,7 @@
       "divisio textus"
     ],
     "_metadata": {
-      "level": "liber2-distinctio43-44",
+      "level": "distinction",
       "generation_method": "descendant_summaries",
       "input_ids": [
         "HuYgTa-159504",
@@ -132,7 +135,7 @@
       "model": "claude-opus-5-5",
       "prompt_version": "interpretation-ancestors-v1",
       "generated_at": "2026-10-03T13:56:48Z",
-      "source_commit": "a56b5be",
+      "source_commit": "a56b5bebe96947c46c3fbba8bc3c260a948f489a",
       "source_structure": "scta-projectfiles/HuYgTa.xml"
     }
   },
@@ -156,7 +159,7 @@
       "faith of Christ"
     ],
     "_metadata": {
-      "level": "liber3-distinctio23",
+      "level": "distinction",
       "generation_method": "descendant_summaries",
       "input_ids": [
         "HuYgTa-188394",
@@ -166,7 +169,7 @@
       "model": "claude-opus-5-5",
       "prompt_version": "interpretation-ancestors-v1",
       "generated_at": "2026-10-11T13:49:15Z",
-      "source_commit": "ee451f4",
+      "source_commit": "ee451f4617f21f0272900786da6a53fda4f5bc21",
       "source_structure": "scta-projectfiles/HuYgTa.xml"
     }
   },
@@ -190,7 +193,7 @@
       "faith of the ancients"
     ],
     "_metadata": {
-      "level": "liber3-distinctio24 liber3-distinctio25",
+      "level": "distinction",
       "generation_method": "descendant_summaries",
       "input_ids": [
         "HuYgTa-190774",
@@ -200,7 +203,7 @@
       "model": "claude-opus-5-5",
       "prompt_version": "interpretation-ancestors-v1",
       "generated_at": "2026-10-11T13:49:15Z",
-      "source_commit": "ee451f4",
+      "source_commit": "ee451f4617f21f0272900786da6a53fda4f5bc21",
       "source_structure": "scta-projectfiles/HuYgTa.xml"
     }
   },
@@ -225,7 +228,7 @@
       "place of angels"
     ],
     "_metadata": {
-      "level": "liber",
+      "level": "book",
       "generation_method": "descendant_summaries",
       "input_ids": [
         "HuYgTa-d1e91",
@@ -236,7 +239,7 @@
       "model": "claude-opus-5-5",
       "prompt_version": "interpretation-ancestors-v1",
       "generated_at": "2026-10-03T13:56:48Z",
-      "source_commit": "a56b5be",
+      "source_commit": "a56b5bebe96947c46c3fbba8bc3c260a948f489a",
       "source_structure": "scta-projectfiles/HuYgTa.xml"
     }
   },
@@ -256,7 +259,7 @@
       "obedience to infidel rulers"
     ],
     "_metadata": {
-      "level": "liber",
+      "level": "book",
       "generation_method": "descendant_summaries",
       "input_ids": [
         "HuYgTa-d1e5268"
@@ -266,7 +269,7 @@
       "model": "claude-opus-5-5",
       "prompt_version": "interpretation-ancestors-v1",
       "generated_at": "2026-10-03T13:56:48Z",
-      "source_commit": "a56b5be",
+      "source_commit": "a56b5bebe96947c46c3fbba8bc3c260a948f489a",
       "source_structure": "scta-projectfiles/HuYgTa.xml"
     }
   },
@@ -289,7 +292,7 @@
       "absolute vs ordained power"
     ],
     "_metadata": {
-      "level": "liber",
+      "level": "book",
       "generation_method": "descendant_summaries",
       "input_ids": [
         "HuYgTa-d1e6333",
@@ -300,7 +303,7 @@
       "model": "claude-opus-5-5",
       "prompt_version": "interpretation-ancestors-v1",
       "generated_at": "2026-10-11T13:49:15Z",
-      "source_commit": "ee451f4",
+      "source_commit": "ee451f4617f21f0272900786da6a53fda4f5bc21",
       "source_structure": "scta-projectfiles/HuYgTa.xml"
     }
   },
@@ -340,7 +343,7 @@
       "model": "claude-opus-5-5",
       "prompt_version": "interpretation-ancestors-v1",
       "generated_at": "2026-10-11T13:49:15Z",
-      "source_commit": "ee451f4",
+      "source_commit": "ee451f4617f21f0272900786da6a53fda4f5bc21",
       "source_structure": "scta-projectfiles/HuYgTa.xml"
     }
   }
