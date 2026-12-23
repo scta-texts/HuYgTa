@@ -1,0 +1,58 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-23T09:15:38Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "86a947ae1502a5a2f748e85dfa69930703c4388c",
+    "generation_method": "hierarchical",
+    "source_file": "cod-TxxxqU_HuYgTa-101117.xml"
+  },
+  "HuYgTa-101117": {
+    "summary": "Thomas divides Lombard's text on angels, whose first part concerns the time and place of their creation, and explains that it is arranged to resolve an apparent conflict of authorities about when they were created.",
+    "claims": [],
+    "concepts": [
+      "division of the text",
+      "angels",
+      "creation"
+    ],
+    "_metadata": {
+      "level": "division of the text",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "HuYgTa-101117-d1e111",
+        "HuYgTa-101117-d1e131"
+      ]
+    }
+  },
+  "HuYgTa-101117-d1e111": {
+    "summary": "Printed title of the division of distinction 2, which concerns the time and place of the creation of the angels.",
+    "claims": [],
+    "concepts": [
+      "angels",
+      "creation",
+      "division of the text"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "HuYgTa-101117-d1e131": {
+    "summary": "Divides Lombard's text: after creation in general he treats purely spiritual creatures, then bodily ones, then man, who is both. The section on angels asks first when and where they were created and then in what state. On the time of their creation the authorities seem to conflict, so Lombard raises the doubt, answers and proves his answer, and then meets an objection drawn from Jerome.",
+    "claims": [],
+    "concepts": [
+      "division of the text",
+      "angels",
+      "creation",
+      "spiritual and corporeal creatures"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  }
+}

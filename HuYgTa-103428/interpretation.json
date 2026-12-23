@@ -1,0 +1,59 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-23T09:15:38Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "86a947ae1502a5a2f748e85dfa69930703c4388c",
+    "generation_method": "hierarchical",
+    "source_file": "cod-TxxxqU_HuYgTa-103428.xml"
+  },
+  "HuYgTa-103428": {
+    "summary": "Thomas divides the part of Lombard's text that names heaven as the first dwelling of the angels, as an introduction to his question on the empyrean.",
+    "claims": [],
+    "concepts": [
+      "division of the text",
+      "angels",
+      "first dwelling of the angels",
+      "empyrean heaven"
+    ],
+    "_metadata": {
+      "level": "division of the text",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "HuYgTa-103428-d1e111",
+        "HuYgTa-103428-d1e129"
+      ]
+    }
+  },
+  "HuYgTa-103428-d1e111": {
+    "summary": "Printed title of the subdivision of the second part of the distinction, on the place where the angels first dwelt.",
+    "claims": [],
+    "concepts": [
+      "angels",
+      "place",
+      "division of the text"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "HuYgTa-103428-d1e129": {
+    "summary": "Divides the second part of Lombard's text, on where the angels first dwelt: Lombard shows that heaven was their dwelling from the beginning, names and describes that heaven, sums up, and then raises and answers a question. The printed division seems to have lost some words. It leads to the question on the empyrean heaven.",
+    "claims": [],
+    "concepts": [
+      "division of the text",
+      "angels",
+      "first dwelling of the angels",
+      "empyrean heaven"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  }
+}
