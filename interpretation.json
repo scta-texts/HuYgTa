@@ -311,14 +311,16 @@
     }
   },
   "HuYgTa": {
-    "summary": "Thomas of Strasbourg's commentary on the four books of Peter Lombard's Sentences. This summary is PARTIAL and rests on only a small fraction of the work: from Book 1, the Prologue and Distinction 37; from Book 2, Distinctions 2 and 43-44; from Book 3, Distinctions 23 and 24-25. Book 4 has no interpretations yet. In the Prologue Thomas defines theology by its end, the love of God. God is its subject under a special ratio proportioned to the wayfarer. Theology is a true science and wisdom, with the articles of faith as its principles, and it is properly 'affective', neither speculative nor practical. Book 1, Distinction 37 holds that God alone is simply ubiquitous and that created spirits are definitively in place through the application of their power. Book 2, Distinction 2 identifies the aevum with an angel's being and makes the empyrean only probable by reason. Book 2, Distinctions 43-44 hold that no sin exceeds God's power to forgive: sin against the Holy Spirit is irremissible only for want of excuse. Both the power to sin and the power to dominate come from God, and obedience to infidel rulers depends on the justice of their rule. Book 3, Distinctions 23-25 ground the treatment of faith in a theory of habit as an absolute quality connoting a relation. Infused faith is a virtue in a broad but not a strict sense; God is its principal object; and no falsehood can underlie it. There are twelve articles, and before the Gospel a minimum of explicit faith sufficed. Other recurring features of the covered material are a careful use of the distinction between God's absolute and ordained power and dialogue with Giles of Rome, Scotus and Henry of Ghent.",
+    "summary": "Thomas of Strasbourg's commentary on the four books of Peter Lombard's Sentences. This summary is PARTIAL and rests on only a small fraction of the work: from Book 1, the Prologue and Distinction 37; from Book 2, Distinctions 2 and 43-44; from Book 3, Distinctions 23 and 24-25; from Book 4, Distinction 13. In the Prologue Thomas defines theology by its end, the love of God. God is its subject under a special ratio proportioned to the wayfarer. Theology is a true science and wisdom, with the articles of faith as its principles, and it is properly 'affective', neither speculative nor practical. Book 1, Distinction 37 holds that God alone is simply ubiquitous and that created spirits are definitively in place through the application of their power. Book 2, Distinction 2 identifies the aevum with an angel's being and makes the empyrean only probable by reason. Book 2, Distinctions 43-44 hold that no sin exceeds God's power to forgive: sin against the Holy Spirit is irremissible only for want of excuse. Both the power to sin and the power to dominate come from God, and obedience to infidel rulers depends on the justice of their rule. Book 3, Distinctions 23-25 ground the treatment of faith in a theory of habit as an absolute quality connoting a relation. Infused faith is a virtue in a broad but not a strict sense; God is its principal object; and no falsehood can underlie it. There are twelve articles, and before the Gospel a minimum of explicit faith sufficed. Book 4, Distinction 13 holds that every priest with due intention consecrates, and that the bread is converted into Christ's body as extended matter. Other recurring features of the covered material are a careful use of the distinction between God's absolute and ordained power and dialogue with Giles of Rome, Scotus and Henry of Ghent.",
     "claims": [
       "Theology is defined by its end, the love of God, and is properly affective.",
       "The wayfarer's theology is a true science according to the capacity of the knower, with the articles of faith as principles.",
       "God alone possesses simple ubiquity; created spirits are definitively in place through their operative power.",
       "No sin is irremissible with respect to God's power.",
       "Infused faith is an infallible virtue, in a broad sense, whose principal object is God.",
-      "There are as many aeva as aeviternal things (against Aquinas)."
+      "There are as many aeva as aeviternal things (against Aquinas).",
+      "Every priest with due form, matter and intention consecrates, whatever his malice, heresy or censure.",
+      "The rational soul is the only substantial form of a human being."
     ],
     "concepts": [
       "Sentences commentary",
@@ -334,7 +336,9 @@
       "articles of faith",
       "Augustinian school",
       "aevum",
-      "empyrean heaven"
+      "empyrean heaven",
+      "power of consecrating",
+      "unity of substantial form"
     ],
     "_metadata": {
       "level": "work",
@@ -342,12 +346,13 @@
       "input_ids": [
         "HuYgTa-d1e86",
         "HuYgTa-d1e3238",
-        "HuYgTa-d1e5329"
+        "HuYgTa-d1e5329",
+        "HuYgTa-d1e6961"
       ],
       "partial": true,
-      "coverage": "3 of 4 direct children have interpretations",
+      "coverage": "4 of 4 direct children have interpretations",
       "model": "claude-opus-5-6",
-      "generated_at": "2026-12-23T09:16:48Z",
+      "generated_at": "2026-12-23T09:22:33Z",
       "source_commit": "86a947ae1502a5a2f748e85dfa69930703c4388c"
     }
   },
@@ -379,6 +384,65 @@
       ],
       "model": "claude-opus-5-6",
       "generated_at": "2026-12-23T09:16:48Z",
+      "source_commit": "86a947ae1502a5a2f748e85dfa69930703c4388c"
+    }
+  },
+  "HuYgTa-d1e8132": {
+    "summary": "Every priest, even a heretical or degraded one, truly consecrates if he uses due form and matter and intends at least in general what Christ instituted, since his power follows an indelible character. Only priests can consecrate. The longest article argues that the bread is converted into Christ's body as extended matter, not as quantity or as the composite of matter and form.",
+    "claims": [
+      "Every priest with due form, matter and intention consecrates, whatever his malice, heresy or censure.",
+      "Priestly order and an at least general intention are necessary for consecration.",
+      "The body that ends the eucharistic conversion is Christ's body as extended matter.",
+      "The rational soul is the only substantial form of a human being.",
+      "Quantity is really distinct from substance."
+    ],
+    "concepts": [
+      "unworthy priest",
+      "power of consecrating",
+      "intention of the minister",
+      "heresy",
+      "body of Christ",
+      "unity of substantial form"
+    ],
+    "_metadata": {
+      "level": "distinction",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "HuYgTa-243651",
+        "HuYgTa-243733"
+      ],
+      "model": "claude-opus-5-6",
+      "generated_at": "2026-12-23T09:22:33Z",
+      "source_commit": "86a947ae1502a5a2f748e85dfa69930703c4388c"
+    }
+  },
+  "HuYgTa-d1e6961": {
+    "summary": "Partial summary of Book 4, resting on distinction 13 alone; it says nothing of the other distinctions. Every priest, even a heretical or degraded one, truly consecrates if he uses due form and matter and intends at least in general what Christ instituted, since his power follows an indelible character. Only priests can consecrate. The longest article argues that the bread is converted into Christ's body as extended matter, not as quantity or as the composite of matter and form.",
+    "claims": [
+      "Every priest with due form, matter and intention consecrates, whatever his malice, heresy or censure.",
+      "Priestly order and an at least general intention are necessary for consecration.",
+      "The body that ends the eucharistic conversion is Christ's body as extended matter.",
+      "The rational soul is the only substantial form of a human being.",
+      "Quantity is really distinct from substance."
+    ],
+    "concepts": [
+      "unworthy priest",
+      "power of consecrating",
+      "intention of the minister",
+      "heresy",
+      "body of Christ",
+      "unity of substantial form"
+    ],
+    "_metadata": {
+      "level": "book",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "HuYgTa-d1e8132"
+      ],
+      "partial": true,
+      "coverage": "1 of 44 direct children have interpretations",
+      "model": "claude-opus-5-6",
+      "generated_at": "2026-12-23T09:22:33Z",
       "source_commit": "86a947ae1502a5a2f748e85dfa69930703c4388c"
     }
   }

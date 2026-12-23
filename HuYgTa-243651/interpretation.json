@@ -1,0 +1,66 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-23T09:21:57Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "86a947ae1502a5a2f748e85dfa69930703c4388c",
+    "generation_method": "hierarchical",
+    "source_file": "cod-TxxxqU_HuYgTa-243651.xml"
+  },
+  "HuYgTa-243651": {
+    "summary": "Thomas divides Distinction 13 into a main part on the one who consecrates, covering his life and profession (sinful, heretical and excommunicated priests) and his order and intention, and an epilogue in which Lombard counts as a heretic whoever does not believe this teaching and explains what a heretic is. Thomas takes up only the first part in his own question.",
+    "claims": [
+      "Lombard teaches that priestly order and the intention to consecrate are both necessary for true consecration.",
+      "Lombard holds that whoever does not believe what is taught of this sacrament is to be reckoned a heretic."
+    ],
+    "concepts": [
+      "division of the text",
+      "minister of the sacrament",
+      "unworthy priest",
+      "heresy",
+      "intention"
+    ],
+    "_metadata": {
+      "level": "division of the text",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "HuYgTa-243651-d1e111",
+        "HuYgTa-243651-d1e124"
+      ]
+    }
+  },
+  "HuYgTa-243651-d1e111": {
+    "summary": "Printed title of Distinction 13, with a note that its division is easy and that it deals with the condition of the minister of the Eucharist.",
+    "claims": [],
+    "concepts": [
+      "minister of the sacrament",
+      "division of the text"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "HuYgTa-243651-d1e124": {
+    "summary": "Thomas divides Lombard's text. After the consecration of the sacrament Lombard turns to the one who consecrates: his life and profession (priests in mortal sin, then heretics and the excommunicated), and his order and intention, both necessary for true consecration, with a side question on the eating of Christ's body. In closing Lombard says that whoever does not believe what this treatise teaches of the sacrament is to be held a heretic, and so shows what a heretic is. The paragraph breaks off as Thomas is about to state his own question.",
+    "claims": [
+      "Lombard teaches that priestly order and the intention to consecrate are both necessary for true consecration of Christ's body.",
+      "Lombard holds that whoever does not believe what is taught of this sacrament is to be reckoned a heretic."
+    ],
+    "concepts": [
+      "division of the text",
+      "minister of the sacrament",
+      "unworthy priest",
+      "heresy",
+      "intention"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  }
+}
